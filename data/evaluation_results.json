@@ -1,0 +1,15 @@
+{
+  "benchmark": "synthetic data",
+  "rfqs": 24,
+  "line_items": 27,
+  "catalog_products": 300,
+  "top1_accuracy": "21/21 (100.0%)",
+  "top3_recall": "100.0% (mean over 21 lines)",
+  "incompatible_rejection_rate": "160/160 (100.0%)",
+  "review_lines_correctly_withheld": "6/6",
+  "unexpected_verified_candidates": 0,
+  "latency_ms_per_line_mean": 3.64,
+  "latency_ms_per_line_p95": 6.64,
+  "environment": "Python 3.12.14, Darwin arm64",
+  "failures": []
+}

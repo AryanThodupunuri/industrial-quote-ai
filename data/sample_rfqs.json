@@ -1,0 +1,771 @@
+[
+ {
+  "id": "demo",
+  "title": "Stainless bolts and SKF bearings",
+  "text": "Hi, we need 200 stainless steel M10 x 50mm A4-80 hex bolts and 100 SKF 6205-2RS bearings. Please provide pricing and availability.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "200 stainless steel M10 x 50mm A4-80 hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 200,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": "A4-80",
+     "material": "stainless steel"
+    },
+    {
+     "source_text": "100 SKF 6205-2RS bearings",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 100,
+     "manufacturer": "SKF",
+     "manufacturer_part_number": "6205-2RS"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M10X50-A480"
+    ],
+    "reject": [
+     "HXB-M10X50-88",
+     "HXB-M10X50-A270",
+     "HXB-M10X50-A470",
+     "HXB-M10X55-A480",
+     "SHC-M10X50-A480"
+    ]
+   },
+   {
+    "relevant": [
+     "6205-2RS"
+    ],
+    "reject": [
+     "6205DDU",
+     "6205-2RSR",
+     "6205-2Z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grade88",
+  "title": "Zinc plated 8.8 carbon bolts",
+  "text": "Please quote 500 pcs M10x50 grade 8.8 carbon steel hex bolts, zinc plated.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "500 pcs M10x50 grade 8.8 carbon steel hex bolts, zinc plated",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 500,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": "8.8",
+     "material": "carbon steel",
+     "finish": "zinc plated"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M10X50-88"
+    ],
+    "reject": [
+     "HXB-M10X50-A480",
+     "HXB-M10X50-109",
+     "HXB-M10X55-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a270",
+  "title": "A2-70 bolts",
+  "text": "Need 300 A2-70 hex head bolts M10 x 50.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "300 A2-70 hex head bolts M10 x 50",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 300,
+     "diameter": "M10",
+     "length": "50",
+     "grade": "A2-70"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M10X50-A270"
+    ],
+    "reject": [
+     "HXB-M10X50-A480",
+     "HXB-M10X50-A470",
+     "HXB-M10X50-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "short_form",
+  "title": "Terse bolt wording",
+  "text": "stainless hex bolt 10x55 A4-80 qty 150",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "stainless hex bolt 10x55 A4-80",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 150,
+     "diameter": "10",
+     "length": "55",
+     "grade": "A4-80",
+     "material": "stainless"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M10X55-A480"
+    ],
+    "reject": [
+     "HXB-M10X50-A480",
+     "HXB-M10X55-A270",
+     "HXB-M10X55-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hdg_mismatch",
+  "title": "Unavailable finish",
+  "text": "Quote 100 M10 x 50 grade 8.8 hex bolts, hot dip galvanized.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "100 M10 x 50 grade 8.8 hex bolts, hot dip galvanized",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 100,
+     "diameter": "M10",
+     "length": "50",
+     "grade": "8.8",
+     "finish": "hot dip galvanized"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "HXB-M10X50-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fine_pitch",
+  "title": "Fine thread",
+  "text": "We require 100 M10x1.25 x 50mm A4-80 hex bolts.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "100 M10x1.25 x 50mm A4-80 hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 100,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": "A4-80",
+     "thread_pitch": "1.25"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M10X50-A480-F"
+    ],
+    "reject": [
+     "HXB-M10X50-A270"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "socket",
+  "title": "Socket head cap screws",
+  "text": "80 off socket head cap screws M10 x 50mm A4-80 please.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "80 off socket head cap screws M10 x 50mm A4-80",
+     "category": "fastener",
+     "product_type": "socket_head_cap_screw",
+     "quantity": 80,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": "A4-80"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "SHC-M10X50-A480"
+    ],
+    "reject": [
+     "HXB-M10X50-A480"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "length_unavailable",
+  "title": "Unstocked length",
+  "text": "Looking for 100 M10 x 90mm A4-80 hex bolts.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "100 M10 x 90mm A4-80 hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 100,
+     "diameter": "M10",
+     "length": "90mm",
+     "grade": "A4-80"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "HXB-M10X50-A480",
+     "HXB-M10X55-A480"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "no_grade",
+  "title": "Grade missing",
+  "text": "Please price 200 stainless M10 x 50mm hex bolts.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "200 stainless M10 x 50mm hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 200,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": null,
+     "material": "stainless"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "HXB-M10X50-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "no_length",
+  "title": "Length missing",
+  "text": "We need 250 A4-80 M10 hex bolts.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "250 A4-80 M10 hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 250,
+     "diameter": "M10",
+     "length": null,
+     "grade": "A4-80"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "HXB-M10X50-A270",
+     "HXB-M10X50-88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nuts",
+  "title": "A4-80 nuts",
+  "text": "Send pricing for 400 M10 A4-80 hex nuts.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "400 M10 A4-80 hex nuts",
+     "category": "nut",
+     "product_type": "hex_nut",
+     "quantity": 400,
+     "diameter": "M10",
+     "grade": "A4-80"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXN-M10-A480"
+    ],
+    "reject": [
+     "HXN-M10-A270",
+     "HXN-M10-8",
+     "LKN-M10-A480"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "carbon_nuts",
+  "title": "Class 8 nuts",
+  "text": "1000 x M10 class 8 carbon steel hex nuts",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "1000 x M10 class 8 carbon steel hex nuts",
+     "category": "nut",
+     "product_type": "hex_nut",
+     "quantity": 1000,
+     "diameter": "M10",
+     "grade": "class 8",
+     "material": "carbon steel"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXN-M10-8"
+    ],
+    "reject": [
+     "HXN-M10-A480",
+     "HXN-M10-A270"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "washers",
+  "title": "A4 washers",
+  "text": "600 flat washers M10 in A4 stainless.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "600 flat washers M10 in A4 stainless",
+     "category": "washer",
+     "product_type": "flat_washer",
+     "quantity": 600,
+     "diameter": "M10",
+     "grade": "A4",
+     "material": "A4 stainless"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "FLW-M10-A4"
+    ],
+    "reject": [
+     "FLW-M10-A2",
+     "FLW-M10-ST"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "washers_316",
+  "title": "316 washers",
+  "text": "Need 500 SS316 flat washers 10mm.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "500 SS316 flat washers 10mm",
+     "category": "washer",
+     "product_type": "flat_washer",
+     "quantity": 500,
+     "diameter": "10mm",
+     "material": "SS316"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "FLW-M10-A4"
+    ],
+    "reject": [
+     "FLW-M10-A2",
+     "FLW-M10-ST"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brg_nsk",
+  "title": "NSK bearing",
+  "text": "Please quote 40 NSK 6205DDU bearings.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "40 NSK 6205DDU bearings",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 40,
+     "manufacturer": "NSK",
+     "manufacturer_part_number": "6205DDU"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "6205DDU"
+    ],
+    "reject": [
+     "6205-2RS",
+     "6205ZZ",
+     "6205-2RSR"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brg_shielded",
+  "title": "Shielded bearing by part number",
+  "text": "25 pieces SKF 6205-2Z",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "25 pieces SKF 6205-2Z",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 25,
+     "manufacturer": "SKF",
+     "manufacturer_part_number": "6205-2Z"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "6205-2Z"
+    ],
+    "reject": [
+     "6205ZZ",
+     "6205DDU"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brg_c3",
+  "title": "C3 clearance",
+  "text": "We need 20 SKF 6205-2RS/C3 bearings.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "20 SKF 6205-2RS/C3 bearings",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 20,
+     "manufacturer": "SKF",
+     "manufacturer_part_number": "6205-2RS/C3"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "6205-2RS/C3"
+    ],
+    "reject": [
+     "6205DDU"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brg_dims",
+  "title": "Bearing by dimensions",
+  "text": "Need 60 rubber sealed (2RS) deep groove ball bearings 25x62x17mm.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "60 rubber sealed (2RS) deep groove ball bearings 25x62x17mm",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 60,
+     "inner_diameter": "25",
+     "outer_diameter": "62",
+     "width": "17mm",
+     "seal_type": "2RS"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "6305-2RS",
+     "6305DDU",
+     "6305-2RSR"
+    ],
+    "reject": [
+     "6305-2Z",
+     "6305ZZ",
+     "6205-2RS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brg_no_seal",
+  "title": "Bearing seal type missing",
+  "text": "30 ball bearings, 25x52x15mm.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "30 ball bearings, 25x52x15mm",
+     "category": "ball_bearing",
+     "product_type": "deep_groove_ball_bearing",
+     "quantity": 30,
+     "inner_diameter": "25",
+     "outer_diameter": "52",
+     "width": "15mm"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "6305-2RS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "seal_fkm",
+  "title": "Viton oil seals",
+  "text": "50 Viton oil seals 25x52x7.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "50 Viton oil seals 25x52x7",
+     "category": "seal",
+     "product_type": "oil_seal",
+     "quantity": 50,
+     "material": "Viton",
+     "inner_diameter": "25",
+     "outer_diameter": "52",
+     "width": "7"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "TC-25X52X7-FKM"
+    ],
+    "reject": [
+     "TC-25X52X7-NBR",
+     "TC-25X40X7-FKM"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "seal_nbr",
+  "title": "Nitrile oil seals",
+  "text": "Quote 120 nitrile radial shaft seals 25 x 52 x 7 mm.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "120 nitrile radial shaft seals 25 x 52 x 7 mm",
+     "category": "seal",
+     "product_type": "oil_seal",
+     "quantity": 120,
+     "material": "nitrile",
+     "inner_diameter": "25",
+     "outer_diameter": "52",
+     "width": "7 mm"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "TC-25X52X7-NBR"
+    ],
+    "reject": [
+     "TC-25X52X7-FKM",
+     "TC-30X47X7-NBR"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oring",
+  "title": "O-rings",
+  "text": "200 NBR o-rings, 25mm ID x 3mm cross section.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "200 NBR o-rings, 25mm ID x 3mm cross section",
+     "category": "seal",
+     "product_type": "o_ring",
+     "quantity": 200,
+     "material": "NBR",
+     "inner_diameter": "25mm",
+     "width": "3mm"
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [
+     "OR-25X3-NBR"
+    ],
+    "reject": [
+     "OR-25X3-FKM",
+     "OR-20X3-NBR"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "certificate",
+  "title": "Certificate requirement",
+  "text": "100 M10 x 50mm A4-80 hex bolts with EN 10204 3.1 material certificate.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "100 M10 x 50mm A4-80 hex bolts with EN 10204 3.1 material certificate",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 100,
+     "diameter": "M10",
+     "length": "50mm",
+     "grade": "A4-80",
+     "other_requirements": [
+      "EN 10204 3.1 certificate"
+     ]
+    }
+   ],
+   "requested_delivery_date": null
+  },
+  "expected": [
+   {
+    "relevant": [],
+    "reject": [
+     "HXB-M10X50-A270"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "multi",
+  "title": "Three-line maintenance order",
+  "text": "Maintenance order: 100 M12 x 40mm A4-80 hex bolts, 100 M12 A4-80 hex nuts and 200 M12 A4 flat washers. Needed by 2027-02-15.",
+  "extraction": {
+   "line_items": [
+    {
+     "source_text": "100 M12 x 40mm A4-80 hex bolts",
+     "category": "fastener",
+     "product_type": "hex_bolt",
+     "quantity": 100,
+     "diameter": "M12",
+     "length": "40mm",
+     "grade": "A4-80"
+    },
+    {
+     "source_text": "100 M12 A4-80 hex nuts",
+     "category": "nut",
+     "product_type": "hex_nut",
+     "quantity": 100,
+     "diameter": "M12",
+     "grade": "A4-80"
+    },
+    {
+     "source_text": "200 M12 A4 flat washers",
+     "category": "washer",
+     "product_type": "flat_washer",
+     "quantity": 200,
+     "diameter": "M12",
+     "grade": "A4"
+    }
+   ],
+   "requested_delivery_date": "2027-02-15"
+  },
+  "expected": [
+   {
+    "relevant": [
+     "HXB-M12X40-A480"
+    ],
+    "reject": [
+     "HXB-M10X50-A480"
+    ]
+   },
+   {
+    "relevant": [
+     "HXN-M12-A480"
+    ],
+    "reject": [
+     "HXN-M10-A480"
+    ]
+   },
+   {
+    "relevant": [
+     "FLW-M12-A4"
+    ],
+    "reject": [
+     "FLW-M10-A4"
+    ]
+   }
+  ]
+ }
+]

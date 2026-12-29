@@ -1,0 +1,26 @@
+[server]
+address = "localhost"  # the MVP has no authentication
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1d4ed8"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#eef2f7"
+textColor = "#1d2939"
+borderColor = "#e4e7ec"
+baseRadius = "0.6rem"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#f2f4f7"
+
+[theme.sidebar]
+backgroundColor = "#0f1b2d"
+secondaryBackgroundColor = "#1b2a41"
+textColor = "#e6ebf2"
+borderColor = "#2a3b55"
+primaryColor = "#7aa7ff"

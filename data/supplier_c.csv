@@ -1,0 +1,101 @@
+supplier_id,supplier_name,sku,manufacturer,manufacturer_part_number,category,product_type,description,material,grade,diameter,length,inner_diameter,outer_diameter,width,thread_pitch,standard,finish,seal_type,clearance,unit_cost,inventory,lead_time_days,moq
+SUP-C,Cobalt MRO Direct,CMD-10000,Nordbolt,HXB-M10X50-A480,fastener,hex_bolt,"M10-50 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,50 mm,,,,,DIN 933,,,,0.4032,60,14,1
+SUP-C,Cobalt MRO Direct,CMD-10007,Nordbolt,HXB-M10X50-A270,fastener,hex_bolt,"M10-50 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,10 mm,50 mm,,,,,DIN 933,,,,0.3193,1200,7,100
+SUP-C,Cobalt MRO Direct,CMD-10014,Nordbolt,HXB-M10X50-A470,fastener,hex_bolt,"M10-50 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,10 mm,50 mm,,,,,DIN 933,,,,0.3700,40,10,1
+SUP-C,Cobalt MRO Direct,CMD-10021,Nordbolt,HXB-M10X50-88,fastener,hex_bolt,"M10-50 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,10 mm,50 mm,,,,,DIN 933,Zinc Plated,,,0.1050,1200,17,50
+SUP-C,Cobalt MRO Direct,CMD-10028,Nordbolt,HXB-M10X50-109,fastener,hex_bolt,"M10-50 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,10 mm,50 mm,,,,,DIN 933,,,,0.2398,1200,12,10
+SUP-C,Cobalt MRO Direct,CMD-10035,Nordbolt,HXB-M10X55-A480,fastener,hex_bolt,"M10-55 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,55 mm,,,,,DIN 933,,,,0.4851,40,8,25
+SUP-C,Cobalt MRO Direct,CMD-10042,Nordbolt,HXB-M10X55-A270,fastener,hex_bolt,"M10-55 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,10 mm,55 mm,,,,,DIN 933,,,,0.3353,150,20,1
+SUP-C,Cobalt MRO Direct,CMD-10049,Nordbolt,HXB-M10X55-A470,fastener,hex_bolt,"M10-55 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,10 mm,55 mm,,,,,DIN 933,,,,0.3846,1200,7,100
+SUP-C,Cobalt MRO Direct,CMD-10056,Nordbolt,HXB-M10X55-88,fastener,hex_bolt,"M10-55 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,10 mm,55 mm,,,,,DIN 933,Zinc Plated,,,0.1102,0,16,100
+SUP-C,Cobalt MRO Direct,CMD-10063,Nordbolt,HXB-M10X55-109,fastener,hex_bolt,"M10-55 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,10 mm,55 mm,,,,,DIN 933,,,,0.2472,0,9,1
+SUP-C,Cobalt MRO Direct,CMD-10070,Nordbolt,HXB-M10X50-A480-F,fastener,hex_bolt,"M10x1.25-50 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,50 mm,,,,1.25,DIN 933,,,,0.4692,1200,11,100
+SUP-C,Cobalt MRO Direct,CMD-10077,Nordbolt,HXP-M10X50-A480,fastener,hex_bolt,"M10-50 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,50 mm,,,,,DIN 931,,,,0.3760,150,7,1
+SUP-C,Cobalt MRO Direct,CMD-10084,Titan Fixings,SHC-M10X50-A480,fastener,socket_head_cap_screw,"M10-50 cap screw hex socket, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,50 mm,,,,,DIN 912,,,,0.6090,150,18,1
+SUP-C,Cobalt MRO Direct,CMD-10091,Titan Fixings,HXB-M12X60-UNMARKED,fastener,hex_bolt,"M12-60 hexagon screw, A4 Stainless",A4 Stainless,,12 mm,60 mm,,,,,DIN 933,,,,0.3132,5000,10,100
+SUP-C,Cobalt MRO Direct,CMD-10098,Nordbolt,HXN-M10-A480,nut,hex_nut,"10mm hexagon nut, A4 Stainless A4 80",A4 Stainless,A4-80,10 mm,,,,,,DIN 934,,,,0.1023,150,11,25
+SUP-C,Cobalt MRO Direct,CMD-10105,Nordbolt,HXN-M10-A270,nut,hex_nut,"10mm hexagon nut, A2 Stainless A2 70",A2 Stainless,A2-70,10 mm,,,,,,DIN 934,,,,0.0752,1200,12,50
+SUP-C,Cobalt MRO Direct,CMD-10112,Nordbolt,HXN-M10-8,nut,hex_nut,"10mm hexagon nut, CARBON STEEL 8",CARBON STEEL,8,10 mm,,,,,,DIN 934,,,,0.0436,600,11,1
+SUP-C,Cobalt MRO Direct,CMD-10119,Titan Fixings,FLW-M10-A4,washer,flat_washer,"10mm plain washer, A4 Stainless A4",A4 Stainless,A4,10 mm,,,,,,DIN 125,,,,0.0642,150,13,25
+SUP-C,Cobalt MRO Direct,CMD-10126,Titan Fixings,FLW-M10-A2,washer,flat_washer,"10mm plain washer, A2 Stainless A2",A2 Stainless,A2,10 mm,,,,,,DIN 125,,,,0.0404,1200,8,25
+SUP-C,Cobalt MRO Direct,CMD-10133,Titan Fixings,FLW-M10-ST,washer,flat_washer,"10mm plain washer, CARBON STEEL",CARBON STEEL,,10 mm,,,,,,DIN 125,,,,0.0153,150,9,1
+SUP-C,Cobalt MRO Direct,CMD-10140,SKF,6205-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6205-2RS ball bearing, 2RS",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,2RS,,4.0320,60,13,1
+SUP-C,Cobalt MRO Direct,CMD-10147,SKF,6205-2Z,ball_bearing,deep_groove_ball_bearing,"SKF 6205-2Z ball bearing, ZZ",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,ZZ,,4.3260,600,11,1
+SUP-C,Cobalt MRO Direct,CMD-10154,NSK,6205DDU,ball_bearing,deep_groove_ball_bearing,"NSK 6205DDU ball bearing, 2RS",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,2RS,,3.9600,40,18,10
+SUP-C,Cobalt MRO Direct,CMD-10161,NSK,6205ZZ,ball_bearing,deep_groove_ball_bearing,"NSK 6205ZZ ball bearing, ZZ",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,ZZ,,3.9240,1200,10,10
+SUP-C,Cobalt MRO Direct,CMD-10168,FAG,6205-2RSR,ball_bearing,deep_groove_ball_bearing,"FAG 6205-2RSR ball bearing, 2RS",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,2RS,,3.5805,5000,15,1
+SUP-C,Cobalt MRO Direct,CMD-10175,FAG,6205-2Z,ball_bearing,deep_groove_ball_bearing,"FAG 6205-2Z ball bearing, ZZ",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,ZZ,,4.1195,0,11,10
+SUP-C,Cobalt MRO Direct,CMD-10182,SKF,6305-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6305-2RS ball bearing, 2RS",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,2RS,,4.4100,5000,14,1
+SUP-C,Cobalt MRO Direct,CMD-10189,SKF,6305-2Z,ball_bearing,deep_groove_ball_bearing,"SKF 6305-2Z ball bearing, ZZ",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,ZZ,,4.2000,40,21,1
+SUP-C,Cobalt MRO Direct,CMD-10196,NSK,6305DDU,ball_bearing,deep_groove_ball_bearing,"NSK 6305DDU ball bearing, 2RS",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,2RS,,3.7080,1200,12,1
+SUP-C,Cobalt MRO Direct,CMD-10203,NSK,6305ZZ,ball_bearing,deep_groove_ball_bearing,"NSK 6305ZZ ball bearing, ZZ",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,ZZ,,3.6720,600,21,1
+SUP-C,Cobalt MRO Direct,CMD-10210,FAG,6305-2RSR,ball_bearing,deep_groove_ball_bearing,"FAG 6305-2RSR ball bearing, 2RS",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,2RS,,3.5420,0,17,10
+SUP-C,Cobalt MRO Direct,CMD-10217,FAG,6305-2Z,ball_bearing,deep_groove_ball_bearing,"FAG 6305-2Z ball bearing, ZZ",Chrome Stl,,,,25 mm,62 mm,17 mm,,,,ZZ,,4.0040,600,17,10
+SUP-C,Cobalt MRO Direct,CMD-10224,SKF,6205-2RS/C3,ball_bearing,deep_groove_ball_bearing,"SKF 6205-2RS/C3 ball bearing, 2RS C3",Chrome Stl,,,,25 mm,52 mm,15 mm,,,,2RS,C3,4.9140,600,10,1
+SUP-C,Cobalt MRO Direct,CMD-10231,Sealtek,TC-25X52X7-NBR,seal,oil_seal,rotary shaft seal 25x52x7 Buna-N,Buna-N,,,,25 mm,52 mm,7 mm,,,,,,0.8245,5000,18,1
+SUP-C,Cobalt MRO Direct,CMD-10238,Sealtek,TC-25X52X7-FKM,seal,oil_seal,rotary shaft seal 25x52x7 FPM,FPM,,,,25 mm,52 mm,7 mm,,,,,,2.2080,150,7,10
+SUP-C,Cobalt MRO Direct,CMD-10245,Sealtek,OR-25X3-NBR,seal,o_ring,o ring seal 25x3 Buna-N,Buna-N,,,,25 mm,,3 mm,,,,,,0.1308,5000,16,1
+SUP-C,Cobalt MRO Direct,CMD-10252,Sealtek,OR-25X3-FKM,seal,o_ring,o ring seal 25x3 FPM,FPM,,,,25 mm,,3 mm,,,,,,0.5280,40,15,1
+SUP-C,Cobalt MRO Direct,CMD-10259,Nordbolt,HXB-M16X50-109,fastener,hex_bolt,"M16-50 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,16 mm,50 mm,,,,,DIN 933,,,,0.5262,0,8,1
+SUP-C,Cobalt MRO Direct,CMD-10266,Titan Fixings,FLW-M8-ST,washer,flat_washer,"8mm plain washer, CARBON STEEL",CARBON STEEL,,8 mm,,,,,,DIN 125,,,,0.0109,1200,7,50
+SUP-C,Cobalt MRO Direct,CMD-10273,Titan Fixings,SPW-M10-ST,washer,spring_washer,"10mm split washer, Spring Steel",Spring Steel,,10 mm,,,,,,DIN 127,,,,0.0202,600,11,1
+SUP-C,Cobalt MRO Direct,CMD-10280,NSK,6204DDU,ball_bearing,deep_groove_ball_bearing,"NSK 6204DDU ball bearing, 2RS",Chrome Stl,,,,20 mm,47 mm,14 mm,,,,2RS,,2.7936,5000,18,10
+SUP-C,Cobalt MRO Direct,CMD-10287,Nordbolt,HXB-M8X25-109,fastener,hex_bolt,"M8-25 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,8 mm,25 mm,,,,,DIN 933,,,,0.1086,150,16,50
+SUP-C,Cobalt MRO Direct,CMD-10294,Nordbolt,HXB-M8X60-A480,fastener,hex_bolt,"M8-60 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,8 mm,60 mm,,,,,DIN 933,,,,0.3299,5000,20,50
+SUP-C,Cobalt MRO Direct,CMD-10301,Nordbolt,HXB-M16X40-A470,fastener,hex_bolt,"M16-40 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,16 mm,40 mm,,,,,DIN 933,,,,0.8745,0,19,1
+SUP-C,Cobalt MRO Direct,CMD-10308,Nordbolt,HXB-M10X40-A470,fastener,hex_bolt,"M10-40 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,10 mm,40 mm,,,,,DIN 933,,,,0.3263,0,7,1
+SUP-C,Cobalt MRO Direct,CMD-10315,Nordbolt,HXB-M12X40-109,fastener,hex_bolt,"M12-40 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,12 mm,40 mm,,,,,DIN 933,,,,0.2881,0,15,1
+SUP-C,Cobalt MRO Direct,CMD-10322,Nordbolt,HXB-M6X40-A470,fastener,hex_bolt,"M6-40 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,6 mm,40 mm,,,,,DIN 933,,,,0.1582,40,18,25
+SUP-C,Cobalt MRO Direct,CMD-10329,Sealtek,OR-15X2-NBR,seal,o_ring,o ring seal 15x2 Buna-N,Buna-N,,,,15 mm,,2 mm,,,,,,0.1200,600,10,10
+SUP-C,Cobalt MRO Direct,CMD-10336,Sealtek,OR-20X3-FKM,seal,o_ring,o ring seal 20x3 FPM,FPM,,,,20 mm,,3 mm,,,,,,0.6050,150,11,1
+SUP-C,Cobalt MRO Direct,CMD-10343,Titan Fixings,FLW-M12-A4,washer,flat_washer,"12mm plain washer, A4 Stainless A4",A4 Stainless,A4,12 mm,,,,,,DIN 125,,,,0.0900,600,17,1
+SUP-C,Cobalt MRO Direct,CMD-10350,Nordbolt,HXB-M6X25-A470,fastener,hex_bolt,"M6-25 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,6 mm,25 mm,,,,,DIN 933,,,,0.1346,600,11,1
+SUP-C,Cobalt MRO Direct,CMD-10357,Nordbolt,HXB-M8X25-A480,fastener,hex_bolt,"M8-25 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,8 mm,25 mm,,,,,DIN 933,,,,0.2337,600,11,25
+SUP-C,Cobalt MRO Direct,CMD-10364,Nordbolt,HXB-M8X55-A480,fastener,hex_bolt,"M8-55 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,8 mm,55 mm,,,,,DIN 933,,,,0.3118,5000,21,50
+SUP-C,Cobalt MRO Direct,CMD-10371,Titan Fixings,FLW-M8-A4,washer,flat_washer,"8mm plain washer, A4 Stainless A4",A4 Stainless,A4,8 mm,,,,,,DIN 125,,,,0.0445,600,14,25
+SUP-C,Cobalt MRO Direct,CMD-10378,FAG,6203-2Z,ball_bearing,deep_groove_ball_bearing,"FAG 6203-2Z ball bearing, ZZ",Chrome Stl,,,,17 mm,40 mm,12 mm,,,,ZZ,,2.7751,0,11,10
+SUP-C,Cobalt MRO Direct,CMD-10385,Nordbolt,HXB-M12X50-A470,fastener,hex_bolt,"M12-50 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,12 mm,50 mm,,,,,DIN 933,,,,0.6105,40,20,10
+SUP-C,Cobalt MRO Direct,CMD-10392,SKF,6204-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6204-2RS ball bearing, 2RS",Chrome Stl,,,,20 mm,47 mm,14 mm,,,,2RS,,3.3264,600,19,10
+SUP-C,Cobalt MRO Direct,CMD-10399,NSK,6000ZZ,ball_bearing,deep_groove_ball_bearing,"NSK 6000ZZ ball bearing, ZZ",Chrome Stl,,,,10 mm,26 mm,8 mm,,,,ZZ,,1.3968,150,12,1
+SUP-C,Cobalt MRO Direct,CMD-10406,Nordbolt,HXB-M16X40-A270,fastener,hex_bolt,"M16-40 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,16 mm,40 mm,,,,,DIN 933,,,,0.7181,600,11,25
+SUP-C,Cobalt MRO Direct,CMD-10413,Nordbolt,HXN-M16-A270,nut,hex_nut,"16mm hexagon nut, A2 Stainless A2 70",A2 Stainless,A2-70,16 mm,,,,,,DIN 934,,,,0.1934,150,18,50
+SUP-C,Cobalt MRO Direct,CMD-10420,Nordbolt,HXB-M16X50-88,fastener,hex_bolt,"M16-50 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,16 mm,50 mm,,,,,DIN 933,Zinc Plated,,,0.2730,0,10,1
+SUP-C,Cobalt MRO Direct,CMD-10427,Sealtek,TC-25X40X7-NBR,seal,oil_seal,rotary shaft seal 25x40x7 Buna-N,Buna-N,,,,25 mm,40 mm,7 mm,,,,,,0.9265,150,9,1
+SUP-C,Cobalt MRO Direct,CMD-10434,SKF,6203-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6203-2RS ball bearing, 2RS",Chrome Stl,,,,17 mm,40 mm,12 mm,,,,2RS,,2.7989,5000,12,10
+SUP-C,Cobalt MRO Direct,CMD-10441,Nordbolt,HXB-M12X55-88,fastener,hex_bolt,"M12-55 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,12 mm,55 mm,,,,,DIN 933,Zinc Plated,,,0.1654,600,7,25
+SUP-C,Cobalt MRO Direct,CMD-10448,Nordbolt,HXB-M16X25-A270,fastener,hex_bolt,"M16-25 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,16 mm,25 mm,,,,,DIN 933,,,,0.6650,1200,11,1
+SUP-C,Cobalt MRO Direct,CMD-10455,Nordbolt,HXB-M6X55-88,fastener,hex_bolt,"M6-55 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,6 mm,55 mm,,,,,DIN 933,Zinc Plated,,,0.0551,5000,19,1
+SUP-C,Cobalt MRO Direct,CMD-10462,Nordbolt,HXB-M12X60-A270,fastener,hex_bolt,"M12-60 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,12 mm,60 mm,,,,,DIN 933,,,,0.5626,150,7,100
+SUP-C,Cobalt MRO Direct,CMD-10469,Nordbolt,HXB-M12X40-A470,fastener,hex_bolt,"M12-40 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,12 mm,40 mm,,,,,DIN 933,,,,0.5145,40,19,1
+SUP-C,Cobalt MRO Direct,CMD-10476,Titan Fixings,SPW-M16-ST,washer,spring_washer,"16mm split washer, Spring Steel",Spring Steel,,16 mm,,,,,,DIN 127,,,,0.0556,0,8,100
+SUP-C,Cobalt MRO Direct,CMD-10483,Sealtek,TC-30X47X7-NBR,seal,oil_seal,rotary shaft seal 30x47x7 Buna-N,Buna-N,,,,30 mm,47 mm,7 mm,,,,,,0.8585,600,9,1
+SUP-C,Cobalt MRO Direct,CMD-10490,Nordbolt,HXB-M8X25-88,fastener,hex_bolt,"M8-25 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,8 mm,25 mm,,,,,DIN 933,Zinc Plated,,,0.0551,150,21,1
+SUP-C,Cobalt MRO Direct,CMD-10497,Titan Fixings,LKN-M8-8,nut,lock_nut,"8mm self-locking nut, CARBON STEEL 8",CARBON STEEL,8,8 mm,,,,,,DIN 985,,,,0.0554,1200,12,1
+SUP-C,Cobalt MRO Direct,CMD-10504,Nordbolt,HXB-M6X55-A470,fastener,hex_bolt,"M6-55 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,6 mm,55 mm,,,,,DIN 933,,,,0.1825,0,7,1
+SUP-C,Cobalt MRO Direct,CMD-10511,Titan Fixings,LKN-M16-A480,nut,lock_nut,"16mm self-locking nut, A4 Stainless A4 80",A4 Stainless,A4-80,16 mm,,,,,,DIN 985,,,,0.6235,5000,12,50
+SUP-C,Cobalt MRO Direct,CMD-10518,Nordbolt,HXB-M6X60-109,fastener,hex_bolt,"M6-60 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,6 mm,60 mm,,,,,DIN 933,,,,0.1295,0,12,50
+SUP-C,Cobalt MRO Direct,CMD-10525,Nordbolt,HXB-M12X25-109,fastener,hex_bolt,"M12-25 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,12 mm,25 mm,,,,,DIN 933,,,,0.2624,40,15,100
+SUP-C,Cobalt MRO Direct,CMD-10532,Nordbolt,HXB-M12X55-A480,fastener,hex_bolt,"M12-55 hexagon screw, A4 Stainless A4 80",A4 Stainless,A4-80,12 mm,55 mm,,,,,DIN 933,,,,0.7078,0,7,1
+SUP-C,Cobalt MRO Direct,CMD-10539,Nordbolt,HXB-M8X25-A470,fastener,hex_bolt,"M8-25 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,8 mm,25 mm,,,,,DIN 933,,,,0.2020,0,15,100
+SUP-C,Cobalt MRO Direct,CMD-10546,SKF,6000-2Z,ball_bearing,deep_groove_ball_bearing,"SKF 6000-2Z ball bearing, ZZ",Chrome Stl,,,,10 mm,26 mm,8 mm,,,,ZZ,,1.5792,0,19,10
+SUP-C,Cobalt MRO Direct,CMD-10553,Sealtek,OR-10X2-FKM,seal,o_ring,o ring seal 10x2 FPM,FPM,,,,10 mm,,2 mm,,,,,,0.5445,5000,16,50
+SUP-C,Cobalt MRO Direct,CMD-10560,Nordbolt,HXB-M6X40-88,fastener,hex_bolt,"M6-40 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,6 mm,40 mm,,,,,DIN 933,Zinc Plated,,,0.0472,600,18,50
+SUP-C,Cobalt MRO Direct,CMD-10567,Nordbolt,HXB-M12X60-88,fastener,hex_bolt,"M12-60 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,12 mm,60 mm,,,,,DIN 933,Zinc Plated,,,0.1732,600,21,25
+SUP-C,Cobalt MRO Direct,CMD-10574,Nordbolt,HXB-M16X40-88,fastener,hex_bolt,"M16-40 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,16 mm,40 mm,,,,,DIN 933,Zinc Plated,,,0.2457,1200,21,100
+SUP-C,Cobalt MRO Direct,CMD-10581,SKF,6206-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6206-2RS ball bearing, 2RS",Chrome Stl,,,,30 mm,62 mm,16 mm,,,,2RS,,4.9392,0,13,10
+SUP-C,Cobalt MRO Direct,CMD-10588,Titan Fixings,FLW-M6-A2,washer,flat_washer,"6mm plain washer, A2 Stainless A2",A2 Stainless,A2,6 mm,,,,,,DIN 125,,,,0.0190,5000,19,50
+SUP-C,Cobalt MRO Direct,CMD-10595,Titan Fixings,FLW-M6-A4,washer,flat_washer,"6mm plain washer, A4 Stainless A4",A4 Stainless,A4,6 mm,,,,,,DIN 125,,,,0.0288,40,11,1
+SUP-C,Cobalt MRO Direct,CMD-10602,Nordbolt,HXB-M8X60-88,fastener,hex_bolt,"M8-60 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,8 mm,60 mm,,,,,DIN 933,Zinc Plated,,,0.0808,150,19,1
+SUP-C,Cobalt MRO Direct,CMD-10609,SKF,6000-2RS,ball_bearing,deep_groove_ball_bearing,"SKF 6000-2RS ball bearing, 2RS",Chrome Stl,,,,10 mm,26 mm,8 mm,,,,2RS,,1.8312,150,16,1
+SUP-C,Cobalt MRO Direct,CMD-10616,Nordbolt,HXB-M8X40-88,fastener,hex_bolt,"M8-40 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,8 mm,40 mm,,,,,DIN 933,Zinc Plated,,,0.0662,600,15,100
+SUP-C,Cobalt MRO Direct,CMD-10623,Nordbolt,HXB-M12X25-A270,fastener,hex_bolt,"M12-25 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,12 mm,25 mm,,,,,DIN 933,,,,0.3209,150,13,1
+SUP-C,Cobalt MRO Direct,CMD-10630,Nordbolt,HXB-M10X60-88,fastener,hex_bolt,"M10-60 hexagon screw, CARBON STEEL 8.8 Zinc Plated",CARBON STEEL,8.8,10 mm,60 mm,,,,,DIN 933,Zinc Plated,,,0.1155,5000,14,100
+SUP-C,Cobalt MRO Direct,CMD-10637,Nordbolt,HXB-M6X50-A470,fastener,hex_bolt,"M6-50 hexagon screw, A4 Stainless A4 70",A4 Stainless,A4-70,6 mm,50 mm,,,,,DIN 933,,,,0.1924,40,13,1
+SUP-C,Cobalt MRO Direct,CMD-10644,Nordbolt,HXB-M6X50-A270,fastener,hex_bolt,"M6-50 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,6 mm,50 mm,,,,,DIN 933,,,,0.1534,40,19,1
+SUP-C,Cobalt MRO Direct,CMD-10651,Nordbolt,HXB-M16X60-A270,fastener,hex_bolt,"M16-60 hexagon screw, A2 Stainless A2 70",A2 Stainless,A2-70,16 mm,60 mm,,,,,DIN 933,,,,0.9753,150,12,25
+SUP-C,Cobalt MRO Direct,CMD-10658,Nordbolt,HXB-M6X40-109,fastener,hex_bolt,"M6-40 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,6 mm,40 mm,,,,,DIN 933,,,,0.1040,150,13,1
+SUP-C,Cobalt MRO Direct,CMD-10665,Nordbolt,HXB-M12X55-109,fastener,hex_bolt,"M12-55 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,12 mm,55 mm,,,,,DIN 933,,,,0.3534,600,15,100
+SUP-C,Cobalt MRO Direct,CMD-10672,Nordbolt,HXB-M16X25-109,fastener,hex_bolt,"M16-25 hexagon screw, ALLOY STEEL 10.9",ALLOY STEEL,10.9,16 mm,25 mm,,,,,DIN 933,,,,0.4676,150,12,50
+SUP-C,Cobalt MRO Direct,CMD-10679,Titan Fixings,LKN-M6-8,nut,lock_nut,"6mm self-locking nut, CARBON STEEL 8",CARBON STEEL,8,6 mm,,,,,,DIN 985,,,,0.0388,0,19,25
+SUP-C,Cobalt MRO Direct,CMD-10686,Titan Fixings,LKN-M6-A480,nut,lock_nut,"6mm self-locking nut, A4 Stainless A4 80",A4 Stainless,A4-80,6 mm,,,,,,DIN 985,,,,0.1177,5000,17,50
+SUP-C,Cobalt MRO Direct,CMD-10693,Sealtek,OR-30X3-FKM,seal,o_ring,o ring seal 30x3 FPM,FPM,,,,30 mm,,3 mm,,,,,,0.5225,150,10,10

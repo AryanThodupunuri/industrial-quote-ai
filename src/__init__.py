@@ -1,0 +1,1 @@
+"""IndustrialQuote AI application package."""

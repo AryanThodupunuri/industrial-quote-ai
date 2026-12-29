@@ -1,0 +1,101 @@
+supplier_id,supplier_name,sku,manufacturer,manufacturer_part_number,category,product_type,description,material,grade,diameter,length,inner_diameter,outer_diameter,width,thread_pitch,standard,finish,seal_type,clearance,unit_cost,inventory,lead_time_days,moq
+SUP-A,Atlas Industrial Supply,AT-10000,Nordbolt,HXB-M10X50-A480,fastener,hex_bolt,Hex Head Bolt M10 x 50mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M10,50,,,,,DIN 933,,,,0.4158,1500,3,50
+SUP-A,Atlas Industrial Supply,AT-10007,Nordbolt,HXB-M10X50-A270,fastener,hex_bolt,Hex Head Bolt M10 x 50mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M10,50,,,,,DIN 933,,,,0.2945,600,5,10
+SUP-A,Atlas Industrial Supply,AT-10014,Nordbolt,HXB-M10X50-A470,fastener,hex_bolt,Hex Head Bolt M10 x 50mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M10,50,,,,,DIN 933,,,,0.3811,40,4,10
+SUP-A,Atlas Industrial Supply,AT-10021,Nordbolt,HXB-M10X50-88,fastener,hex_bolt,Hex Head Bolt M10 x 50mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M10,50,,,,,DIN 933,Zinc Plated,,,0.1372,5000,7,10
+SUP-A,Atlas Industrial Supply,AT-10028,Nordbolt,HXB-M10X50-109,fastener,hex_bolt,Hex Head Bolt M10 x 50mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M10,50,,,,,DIN 933,,,,0.2068,1200,3,100
+SUP-A,Atlas Industrial Supply,AT-10035,Nordbolt,HXB-M10X55-A480,fastener,hex_bolt,Hex Head Bolt M10 x 55mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M10,55,,,,,DIN 933,,,,0.4807,5000,3,1
+SUP-A,Atlas Industrial Supply,AT-10042,Nordbolt,HXB-M10X55-A270,fastener,hex_bolt,Hex Head Bolt M10 x 55mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M10,55,,,,,DIN 933,,,,0.3450,600,7,10
+SUP-A,Atlas Industrial Supply,AT-10049,Nordbolt,HXB-M10X55-A470,fastener,hex_bolt,Hex Head Bolt M10 x 55mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M10,55,,,,,DIN 933,,,,0.4235,40,4,100
+SUP-A,Atlas Industrial Supply,AT-10056,Nordbolt,HXB-M10X55-88,fastener,hex_bolt,Hex Head Bolt M10 x 55mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M10,55,,,,,DIN 933,Zinc Plated,,,0.1367,40,4,1
+SUP-A,Atlas Industrial Supply,AT-10063,Nordbolt,HXB-M10X55-109,fastener,hex_bolt,Hex Head Bolt M10 x 55mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M10,55,,,,,DIN 933,,,,0.2402,150,3,1
+SUP-A,Atlas Industrial Supply,AT-10070,Nordbolt,HXB-M10X50-A480-F,fastener,hex_bolt,Hex Head Bolt M10x1.25 x 50mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M10,50,,,,1.25,DIN 933,,,,0.5610,5000,3,10
+SUP-A,Atlas Industrial Supply,AT-10077,Nordbolt,HXP-M10X50-A480,fastener,hex_bolt,Hex Head Bolt M10 x 50mm A4-80 Stainless Steel 316 DIN 931,Stainless Steel 316,A4-80,M10,50,,,,,DIN 931,,,,0.4280,600,5,100
+SUP-A,Atlas Industrial Supply,AT-10084,Titan Fixings,SHC-M10X50-A480,fastener,socket_head_cap_screw,Socket Head Cap Screw M10 x 50mm A4-80 Stainless Steel 316 DIN 912,Stainless Steel 316,A4-80,M10,50,,,,,DIN 912,,,,0.5568,150,3,1
+SUP-A,Atlas Industrial Supply,AT-10091,Titan Fixings,HXB-M12X60-UNMARKED,fastener,hex_bolt,Hex Head Bolt M12 x 60mm Stainless Steel 316 DIN 933,Stainless Steel 316,,M12,60,,,,,DIN 933,,,,0.3161,1200,7,10
+SUP-A,Atlas Industrial Supply,AT-10098,Nordbolt,HXN-M10-A480,nut,hex_nut,Hex Nut M10 A4-80 Stainless Steel 316 DIN 934,Stainless Steel 316,A4-80,M10,,,,,,DIN 934,,,,0.1210,600,5,50
+SUP-A,Atlas Industrial Supply,AT-10105,Nordbolt,HXN-M10-A270,nut,hex_nut,Hex Nut M10 A2-70 Stainless Steel 304 DIN 934,Stainless Steel 304,A2-70,M10,,,,,,DIN 934,,,,0.0824,40,6,1
+SUP-A,Atlas Industrial Supply,AT-10112,Nordbolt,HXN-M10-8,nut,hex_nut,Hex Nut M10 8 Carbon Steel DIN 934,Carbon Steel,8,M10,,,,,,DIN 934,,,,0.0428,0,2,1
+SUP-A,Atlas Industrial Supply,AT-10119,Titan Fixings,FLW-M10-A4,washer,flat_washer,Flat Washer M10 A4 Stainless Steel 316 DIN 125,Stainless Steel 316,A4,M10,,,,,,DIN 125,,,,0.0576,5000,7,1
+SUP-A,Atlas Industrial Supply,AT-10126,Titan Fixings,FLW-M10-A2,washer,flat_washer,Flat Washer M10 A2 Stainless Steel 304 DIN 125,Stainless Steel 304,A2,M10,,,,,,DIN 125,,,,0.0420,1200,5,1
+SUP-A,Atlas Industrial Supply,AT-10133,Titan Fixings,FLW-M10-ST,washer,flat_washer,Flat Washer M10 Carbon Steel DIN 125,Carbon Steel,,M10,,,,,,DIN 125,,,,0.0156,1200,6,25
+SUP-A,Atlas Industrial Supply,AT-10140,SKF,6205-2RS,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205-2RS 25x52x15mm 2RS,Chrome Steel,,,,25,52,15,,,,2RS,,4.2000,1500,7,10
+SUP-A,Atlas Industrial Supply,AT-10147,SKF,6205-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205-2Z 25x52x15mm ZZ,Chrome Steel,,,,25,52,15,,,,ZZ,,3.9900,5000,4,10
+SUP-A,Atlas Industrial Supply,AT-10154,NSK,6205DDU,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205DDU 25x52x15mm 2RS,Chrome Steel,,,,25,52,15,,,,2RS,,3.6720,0,5,10
+SUP-A,Atlas Industrial Supply,AT-10161,NSK,6205ZZ,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205ZZ 25x52x15mm ZZ,Chrome Steel,,,,25,52,15,,,,ZZ,,3.4920,600,7,1
+SUP-A,Atlas Industrial Supply,AT-10168,FAG,6205-2RSR,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205-2RSR 25x52x15mm 2RS,Chrome Steel,,,,25,52,15,,,,2RS,,3.8500,1200,6,1
+SUP-A,Atlas Industrial Supply,AT-10175,FAG,6205-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205-2Z 25x52x15mm ZZ,Chrome Steel,,,,25,52,15,,,,ZZ,,3.6575,5000,7,10
+SUP-A,Atlas Industrial Supply,AT-10182,SKF,6305-2RS,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305-2RS 25x62x17mm 2RS,Chrome Steel,,,,25,62,17,,,,2RS,,4.5360,1200,3,1
+SUP-A,Atlas Industrial Supply,AT-10189,SKF,6305-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305-2Z 25x62x17mm ZZ,Chrome Steel,,,,25,62,17,,,,ZZ,,4.3260,40,6,10
+SUP-A,Atlas Industrial Supply,AT-10196,NSK,6305DDU,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305DDU 25x62x17mm 2RS,Chrome Steel,,,,25,62,17,,,,2RS,,3.3120,1200,5,10
+SUP-A,Atlas Industrial Supply,AT-10203,NSK,6305ZZ,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305ZZ 25x62x17mm ZZ,Chrome Steel,,,,25,62,17,,,,ZZ,,3.3120,0,4,10
+SUP-A,Atlas Industrial Supply,AT-10210,FAG,6305-2RSR,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305-2RSR 25x62x17mm 2RS,Chrome Steel,,,,25,62,17,,,,2RS,,3.8115,0,6,1
+SUP-A,Atlas Industrial Supply,AT-10217,FAG,6305-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6305-2Z 25x62x17mm ZZ,Chrome Steel,,,,25,62,17,,,,ZZ,,3.6190,0,5,10
+SUP-A,Atlas Industrial Supply,AT-10224,SKF,6205-2RS/C3,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6205-2RS/C3 25x52x15mm 2RS C3,Chrome Steel,,,,25,52,15,,,,2RS,C3,4.2770,1200,3,1
+SUP-A,Atlas Industrial Supply,AT-10231,Sealtek,TC-25X52X7-NBR,seal,oil_seal,Radial Shaft Oil Seal 25x52x7mm Nitrile (NBR),Nitrile (NBR),,,,25,52,7,,,,,,0.9095,1200,4,1
+SUP-A,Atlas Industrial Supply,AT-10238,Sealtek,TC-25X52X7-FKM,seal,oil_seal,Radial Shaft Oil Seal 25x52x7mm FKM,FKM,,,,25,52,7,,,,,,2.5920,1200,3,25
+SUP-A,Atlas Industrial Supply,AT-10245,Sealtek,OR-25X3-NBR,seal,o_ring,O-Ring 25x3mm Nitrile (NBR),Nitrile (NBR),,,,25,,3,,,,,,0.1308,5000,3,100
+SUP-A,Atlas Industrial Supply,AT-10252,Sealtek,OR-25X3-FKM,seal,o_ring,O-Ring 25x3mm FKM,FKM,,,,25,,3,,,,,,0.5555,600,7,100
+SUP-A,Atlas Industrial Supply,AT-10259,FAG,6000-2RSR,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6000-2RSR 10x26x8mm 2RS,Chrome Steel,,,,10,26,8,,,,2RS,,1.5862,600,5,10
+SUP-A,Atlas Industrial Supply,AT-10266,Nordbolt,HXB-M8X25-88,fastener,hex_bolt,Hex Head Bolt M8 x 25mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M8,25,,,,,DIN 933,Zinc Plated,,,0.0698,40,2,1
+SUP-A,Atlas Industrial Supply,AT-10273,Nordbolt,HXB-M6X40-A270,fastener,hex_bolt,Hex Head Bolt M6 x 40mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M6,40,,,,,DIN 933,,,,0.1423,0,6,50
+SUP-A,Atlas Industrial Supply,AT-10280,Sealtek,TC-20X35X7-NBR,seal,oil_seal,Radial Shaft Oil Seal 20x35x7mm Nitrile (NBR),Nitrile (NBR),,,,20,35,7,,,,,,0.8415,1200,2,1
+SUP-A,Atlas Industrial Supply,AT-10287,Nordbolt,HXB-M12X40-A480,fastener,hex_bolt,Hex Head Bolt M12 x 40mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M12,40,,,,,DIN 933,,,,0.5330,5000,2,100
+SUP-A,Atlas Industrial Supply,AT-10294,Nordbolt,HXB-M10X60-A470,fastener,hex_bolt,Hex Head Bolt M10 x 60mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M10,60,,,,,DIN 933,,,,0.4029,0,4,1
+SUP-A,Atlas Industrial Supply,AT-10301,Nordbolt,HXB-M10X40-A470,fastener,hex_bolt,Hex Head Bolt M10 x 40mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M10,40,,,,,DIN 933,,,,0.3130,1200,4,1
+SUP-A,Atlas Industrial Supply,AT-10308,Nordbolt,HXB-M8X50-A480,fastener,hex_bolt,Hex Head Bolt M8 x 50mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M8,50,,,,,DIN 933,,,,0.3146,40,3,50
+SUP-A,Atlas Industrial Supply,AT-10315,FAG,6206-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6206-2Z 30x62x16mm ZZ,Chrome Steel,,,,30,62,16,,,,ZZ,,5.0820,1200,3,10
+SUP-A,Atlas Industrial Supply,AT-10322,Nordbolt,HXB-M8X25-A270,fastener,hex_bolt,Hex Head Bolt M8 x 25mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M8,25,,,,,DIN 933,,,,0.1742,600,2,1
+SUP-A,Atlas Industrial Supply,AT-10329,NSK,6203DDU,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6203DDU 17x40x12mm 2RS,Chrome Steel,,,,17,40,12,,,,2RS,,2.3256,5000,4,10
+SUP-A,Atlas Industrial Supply,AT-10336,Sealtek,OR-30X3-NBR,seal,o_ring,O-Ring 30x3mm Nitrile (NBR),Nitrile (NBR),,,,30,,3,,,,,,0.1260,600,7,25
+SUP-A,Atlas Industrial Supply,AT-10343,Nordbolt,HXN-M12-A480,nut,hex_nut,Hex Nut M12 A4-80 Stainless Steel 316 DIN 934,Stainless Steel 316,A4-80,M12,,,,,,DIN 934,,,,0.1534,5000,7,100
+SUP-A,Atlas Industrial Supply,AT-10350,Nordbolt,HXB-M6X60-A470,fastener,hex_bolt,Hex Head Bolt M6 x 60mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M6,60,,,,,DIN 933,,,,0.1933,0,7,25
+SUP-A,Atlas Industrial Supply,AT-10357,Nordbolt,HXN-M16-A270,nut,hex_nut,Hex Nut M16 A2-70 Stainless Steel 304 DIN 934,Stainless Steel 304,A2-70,M16,,,,,,DIN 934,,,,0.2122,0,3,1
+SUP-A,Atlas Industrial Supply,AT-10364,Nordbolt,HXB-M16X55-88,fastener,hex_bolt,Hex Head Bolt M16 x 55mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M16,55,,,,,DIN 933,Zinc Plated,,,0.3746,1200,3,25
+SUP-A,Atlas Industrial Supply,AT-10371,Nordbolt,HXB-M6X40-88,fastener,hex_bolt,Hex Head Bolt M6 x 40mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M6,40,,,,,DIN 933,Zinc Plated,,,0.0662,40,5,10
+SUP-A,Atlas Industrial Supply,AT-10378,Nordbolt,HXB-M6X40-A470,fastener,hex_bolt,Hex Head Bolt M6 x 40mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M6,40,,,,,DIN 933,,,,0.1648,0,6,25
+SUP-A,Atlas Industrial Supply,AT-10385,Nordbolt,HXB-M6X60-88,fastener,hex_bolt,Hex Head Bolt M6 x 60mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M6,60,,,,,DIN 933,Zinc Plated,,,0.0732,0,6,100
+SUP-A,Atlas Industrial Supply,AT-10392,Nordbolt,HXB-M10X40-A480,fastener,hex_bolt,Hex Head Bolt M10 x 40mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M10,40,,,,,DIN 933,,,,0.3478,0,3,1
+SUP-A,Atlas Industrial Supply,AT-10399,Nordbolt,HXB-M10X40-109,fastener,hex_bolt,Hex Head Bolt M10 x 40mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M10,40,,,,,DIN 933,,,,0.2079,600,3,25
+SUP-A,Atlas Industrial Supply,AT-10406,Nordbolt,HXN-M8-8,nut,hex_nut,Hex Nut M8 8 Carbon Steel DIN 934,Carbon Steel,8,M8,,,,,,DIN 934,,,,0.0291,0,5,1
+SUP-A,Atlas Industrial Supply,AT-10413,Titan Fixings,LKN-M16-8,nut,lock_nut,Nylon Insert Lock Nut M16 8 Carbon Steel DIN 985,Carbon Steel,8,M16,,,,,,DIN 985,,,,0.1914,600,5,10
+SUP-A,Atlas Industrial Supply,AT-10420,Sealtek,OR-30X3-FKM,seal,o_ring,O-Ring 30x3mm FKM,FKM,,,,30,,3,,,,,,0.5555,600,7,100
+SUP-A,Atlas Industrial Supply,AT-10427,Nordbolt,HXN-M12-8,nut,hex_nut,Hex Nut M12 8 Carbon Steel DIN 934,Carbon Steel,8,M12,,,,,,DIN 934,,,,0.0654,5000,5,100
+SUP-A,Atlas Industrial Supply,AT-10434,Nordbolt,HXB-M10X25-A480,fastener,hex_bolt,Hex Head Bolt M10 x 25mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M10,25,,,,,DIN 933,,,,0.3024,40,3,10
+SUP-A,Atlas Industrial Supply,AT-10441,SKF,6201-2Z,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6201-2Z 12x32x10mm ZZ,Chrome Steel,,,,12,32,10,,,,ZZ,,1.8749,1200,6,10
+SUP-A,Atlas Industrial Supply,AT-10448,NSK,6204DDU,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6204DDU 20x47x14mm 2RS,Chrome Steel,,,,20,47,14,,,,2RS,,2.6784,5000,2,10
+SUP-A,Atlas Industrial Supply,AT-10455,Sealtek,TC-35X52X8-FKM,seal,oil_seal,Radial Shaft Oil Seal 35x52x8mm FKM,FKM,,,,35,52,8,,,,,,2.2320,1200,6,25
+SUP-A,Atlas Industrial Supply,AT-10462,Nordbolt,HXB-M16X55-A470,fastener,hex_bolt,Hex Head Bolt M16 x 55mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M16,55,,,,,DIN 933,,,,1.0909,40,6,1
+SUP-A,Atlas Industrial Supply,AT-10469,Nordbolt,HXB-M10X40-A270,fastener,hex_bolt,Hex Head Bolt M10 x 40mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M10,40,,,,,DIN 933,,,,0.2623,40,6,1
+SUP-A,Atlas Industrial Supply,AT-10476,Nordbolt,HXB-M16X60-109,fastener,hex_bolt,Hex Head Bolt M16 x 60mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M16,60,,,,,DIN 933,,,,0.5914,5000,5,1
+SUP-A,Atlas Industrial Supply,AT-10483,Titan Fixings,LKN-M16-A480,nut,lock_nut,Nylon Insert Lock Nut M16 A4-80 Stainless Steel 316 DIN 985,Stainless Steel 316,A4-80,M16,,,,,,DIN 985,,,,0.5434,1200,6,1
+SUP-A,Atlas Industrial Supply,AT-10490,Nordbolt,HXB-M12X40-A270,fastener,hex_bolt,Hex Head Bolt M12 x 40mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M12,40,,,,,DIN 933,,,,0.3892,1200,5,1
+SUP-A,Atlas Industrial Supply,AT-10497,Nordbolt,HXB-M6X25-A270,fastener,hex_bolt,Hex Head Bolt M6 x 25mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M6,25,,,,,DIN 933,,,,0.1278,1200,4,50
+SUP-A,Atlas Industrial Supply,AT-10504,Nordbolt,HXB-M8X55-A480,fastener,hex_bolt,Hex Head Bolt M8 x 55mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M8,55,,,,,DIN 933,,,,0.3087,40,7,100
+SUP-A,Atlas Industrial Supply,AT-10511,Sealtek,TC-30X47X7-NBR,seal,oil_seal,Radial Shaft Oil Seal 30x47x7mm Nitrile (NBR),Nitrile (NBR),,,,30,47,7,,,,,,0.8670,40,5,10
+SUP-A,Atlas Industrial Supply,AT-10518,Nordbolt,HXB-M12X60-A470,fastener,hex_bolt,Hex Head Bolt M12 x 60mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M12,60,,,,,DIN 933,,,,0.5861,5000,4,100
+SUP-A,Atlas Industrial Supply,AT-10525,FAG,6203-2RSR,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6203-2RSR 17x40x12mm 2RS,Chrome Steel,,,,17,40,12,,,,2RS,,2.7751,150,2,1
+SUP-A,Atlas Industrial Supply,AT-10532,Nordbolt,HXB-M8X50-109,fastener,hex_bolt,Hex Head Bolt M8 x 50mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M8,50,,,,,DIN 933,,,,0.1632,1200,2,50
+SUP-A,Atlas Industrial Supply,AT-10539,Sealtek,TC-40X62X8-NBR,seal,oil_seal,Radial Shaft Oil Seal 40x62x8mm Nitrile (NBR),Nitrile (NBR),,,,40,62,8,,,,,,0.7990,1200,6,1
+SUP-A,Atlas Industrial Supply,AT-10546,Nordbolt,HXB-M12X60-A270,fastener,hex_bolt,Hex Head Bolt M12 x 60mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M12,60,,,,,DIN 933,,,,0.5115,40,2,10
+SUP-A,Atlas Industrial Supply,AT-10553,Sealtek,OR-10X2-NBR,seal,o_ring,O-Ring 10x2mm Nitrile (NBR),Nitrile (NBR),,,,10,,2,,,,,,0.1188,150,3,10
+SUP-A,Atlas Industrial Supply,AT-10560,Sealtek,TC-20X35X7-FKM,seal,oil_seal,Radial Shaft Oil Seal 20x35x7mm FKM,FKM,,,,20,35,7,,,,,,2.5440,1200,4,100
+SUP-A,Atlas Industrial Supply,AT-10567,Nordbolt,HXB-M16X40-A470,fastener,hex_bolt,Hex Head Bolt M16 x 40mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M16,40,,,,,DIN 933,,,,0.9351,0,6,100
+SUP-A,Atlas Industrial Supply,AT-10574,Nordbolt,HXB-M6X60-109,fastener,hex_bolt,Hex Head Bolt M6 x 60mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M6,60,,,,,DIN 933,,,,0.1222,5000,3,1
+SUP-A,Atlas Industrial Supply,AT-10581,Nordbolt,HXB-M16X25-A270,fastener,hex_bolt,Hex Head Bolt M16 x 25mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M16,25,,,,,DIN 933,,,,0.6045,0,7,1
+SUP-A,Atlas Industrial Supply,AT-10588,Nordbolt,HXB-M12X60-88,fastener,hex_bolt,Hex Head Bolt M12 x 60mm 8.8 Carbon Steel DIN 933 Zinc Plated,Carbon Steel,8.8,M12,60,,,,,DIN 933,Zinc Plated,,,0.2518,40,4,10
+SUP-A,Atlas Industrial Supply,AT-10595,NSK,6206ZZ,ball_bearing,deep_groove_ball_bearing,Deep Groove Ball Bearing 6206ZZ 30x62x16mm ZZ,Chrome Steel,,,,30,62,16,,,,ZZ,,4.2336,5000,3,10
+SUP-A,Atlas Industrial Supply,AT-10602,Nordbolt,HXB-M12X25-A470,fastener,hex_bolt,Hex Head Bolt M12 x 25mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M12,25,,,,,DIN 933,,,,0.4162,1200,4,25
+SUP-A,Atlas Industrial Supply,AT-10609,Nordbolt,HXB-M6X50-A270,fastener,hex_bolt,Hex Head Bolt M6 x 50mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M6,50,,,,,DIN 933,,,,0.1442,0,5,100
+SUP-A,Atlas Industrial Supply,AT-10616,Nordbolt,HXN-M6-A270,nut,hex_nut,Hex Nut M6 A2-70 Stainless Steel 304 DIN 934,Stainless Steel 304,A2-70,M6,,,,,,DIN 934,,,,0.0400,0,4,1
+SUP-A,Atlas Industrial Supply,AT-10623,Titan Fixings,LKN-M10-8,nut,lock_nut,Nylon Insert Lock Nut M10 8 Carbon Steel DIN 985,Carbon Steel,8,M10,,,,,,DIN 985,,,,0.0768,5000,3,10
+SUP-A,Atlas Industrial Supply,AT-10630,Nordbolt,HXB-M8X40-A270,fastener,hex_bolt,Hex Head Bolt M8 x 40mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M8,40,,,,,DIN 933,,,,0.2070,1200,5,100
+SUP-A,Atlas Industrial Supply,AT-10637,Nordbolt,HXB-M16X40-A270,fastener,hex_bolt,Hex Head Bolt M16 x 40mm A2-70 Stainless Steel 304 DIN 933,Stainless Steel 304,A2-70,M16,40,,,,,DIN 933,,,,0.7907,0,2,1
+SUP-A,Atlas Industrial Supply,AT-10644,Nordbolt,HXB-M6X60-A480,fastener,hex_bolt,Hex Head Bolt M6 x 60mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M6,60,,,,,DIN 933,,,,0.2218,1200,4,1
+SUP-A,Atlas Industrial Supply,AT-10651,Nordbolt,HXN-M12-A270,nut,hex_nut,Hex Nut M12 A2-70 Stainless Steel 304 DIN 934,Stainless Steel 304,A2-70,M12,,,,,,DIN 934,,,,0.1320,1200,5,1
+SUP-A,Atlas Industrial Supply,AT-10658,Nordbolt,HXB-M12X50-A480,fastener,hex_bolt,Hex Head Bolt M12 x 50mm A4-80 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-80,M12,50,,,,,DIN 933,,,,0.6048,0,4,10
+SUP-A,Atlas Industrial Supply,AT-10665,Nordbolt,HXB-M16X25-A470,fastener,hex_bolt,Hex Head Bolt M16 x 25mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M16,25,,,,,DIN 933,,,,0.6710,150,7,1
+SUP-A,Atlas Industrial Supply,AT-10672,Titan Fixings,FLW-M12-ST,washer,flat_washer,Flat Washer M12 Carbon Steel DIN 125,Carbon Steel,,M12,,,,,,DIN 125,,,,0.0223,5000,4,1
+SUP-A,Atlas Industrial Supply,AT-10679,Nordbolt,HXB-M8X60-109,fastener,hex_bolt,Hex Head Bolt M8 x 60mm 10.9 Alloy Steel DIN 933,Alloy Steel,10.9,M8,60,,,,,DIN 933,,,,0.1846,600,7,50
+SUP-A,Atlas Industrial Supply,AT-10686,Nordbolt,HXB-M6X55-A470,fastener,hex_bolt,Hex Head Bolt M6 x 55mm A4-70 Stainless Steel 316 DIN 933,Stainless Steel 316,A4-70,M6,55,,,,,DIN 933,,,,0.1864,40,3,1
+SUP-A,Atlas Industrial Supply,AT-10693,Titan Fixings,SPW-M16-ST,washer,spring_washer,Spring Lock Washer M16 Spring Steel DIN 127,Spring Steel,,M16,,,,,,DIN 127,,,,0.0546,0,7,1
