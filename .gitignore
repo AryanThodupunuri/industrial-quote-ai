@@ -9,3 +9,5 @@ __pycache__/
 screenshots/
 .DS_Store
 .agents/
+demo.mov
+demo_small.mp4
