@@ -1,5 +1,9 @@
 # IndustrialQuote AI | MVP
 
+
+https://github.com/user-attachments/assets/88082aa6-908a-48b2-a5b0-31700a65ff64
+
+
 A quoting assistant for industrial distributors. AI reads the customer's request, fixed rules handle matching and pricing, and a person signs off on every quote.
 
 All the catalog data, prices and stock levels here are **synthetic**.
